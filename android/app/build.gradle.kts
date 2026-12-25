@@ -53,7 +53,7 @@ android {
     }
 }
 
-kotlin { jvmToolchain(21) }
+kotlin { jvmToolchain(25) }
 
 dependencies {
     implementation(libs.androidx.core.ktx)
